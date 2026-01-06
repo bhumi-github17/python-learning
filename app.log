@@ -1,0 +1,5 @@
+%m-05 11:16:36-root-DEBUG-This is debug message
+%m-05 11:16:36-root-INFO-This is an info message
+%m-05 11:16:36-root-WARNING-This is warning message
+%m-05 11:16:36-root-ERROR-This is error message
+%m-05 11:16:36-root-CRITICAL-This is critical message

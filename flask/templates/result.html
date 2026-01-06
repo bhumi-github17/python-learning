@@ -1,0 +1,15 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RESULT PAGE </title>
+</head>
+<body>
+    <h1> Welcome to your score </h1>
+    <p> The marks you achieved is, Based on that your result is: {{result}}</p>
+    {% if result >= 50%}
+    <h1> You have PASSED with {{result}} marks!!</h1>
+    {%else%}
+    <h1> You have FAILED with {{result}} marks!!</h1>
+    {% endif %}
+</body>
+</html>

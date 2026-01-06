@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FINAL RESULT PAGE </title>
+</head>
+<body>
+    <h1> FINAL RESULT </h1>
+    <table border=2>
+        {% for key,value in result.items()%}
+        <tr>
+            {# This is the comment section #}
+            <th> {{key}} </th>
+            <th> {{value}} </th>
+        </tr>
+        {%endfor %}
+    </table>
+</body>
+</html>
